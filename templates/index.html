@@ -1,0 +1,19 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portal</title>
+</head>
+<body>
+    <h1>SecureDevOps Student Portal</h1>
+    <p>Welcome to the student management system.</p>
+
+    <h2>Students</h2>
+
+    {% for student in students %}
+        <p>{{ student.name }} - ID: {{ student.id }}</p>
+    {% endfor %}
+
+    <a href="/students">View all students</a>
+</body>
+</html>
