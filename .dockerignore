@@ -1,0 +1,9 @@
+.env
+.git
+venv
+projectvenv
+__pycache__
+.pytest_cache
+*.pyc
+*.db
+.DS_Store
